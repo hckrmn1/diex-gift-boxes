@@ -81,7 +81,7 @@ export default function HeroSection() {
               <span className="font-display block text-xl font-bold text-[#233827] sm:text-2xl">
                 50 – 500 u.
               </span>
-              <span className="text-[#233827]/70">Lotes B2B &amp; Sindicatos</span>
+              <span className="text-[#233827]/70">Lotes Empresas &amp; Sindicatos</span>
             </div>
             <div>
               <span className="font-display block text-xl font-bold text-[#233827] sm:text-2xl">

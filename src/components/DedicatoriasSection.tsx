@@ -79,8 +79,8 @@ export default function DedicatoriasSection({
                     }`}
                   >
                     {t === "B2C"
-                      ? "Personal / Familiar (B2C)"
-                      : "Institucional / Sindicato (B2B)"}
+                      ? "Personal / Familiar"
+                      : "Institucional / Sindicato"}
                   </button>
                 ))}
               </div>

@@ -11,7 +11,7 @@ export default function LogisticaB2BSection() {
 
   const handleCotizar = (e: React.FormEvent) => {
     e.preventDefault();
-    const texto = `Hola DIEX Gift Boxes, solicito cotización formal B2B:\n- Institución/Empresa: ${empresa}\n- Cantidad estimada: ${cantidad}\n- Contacto: ${contacto}`;
+    const texto = `Hola DIEX Gift Boxes, solicito cotización formal para institución:\n- Institución/Empresa: ${empresa}\n- Cantidad estimada: ${cantidad}\n- Contacto: ${contacto}`;
     window.open(
       `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(texto)}`,
       "_blank"
@@ -94,7 +94,7 @@ export default function LogisticaB2BSection() {
               <div className="flex items-center gap-2 text-[#C89B54]">
                 <Building2 className="h-5 w-5" />
                 <span className="text-xs font-bold uppercase tracking-widest">
-                  Cotización Express B2B
+                  Cotización Express Empresas
                 </span>
               </div>
               <h3 className="font-display mt-2 text-2xl font-semibold">

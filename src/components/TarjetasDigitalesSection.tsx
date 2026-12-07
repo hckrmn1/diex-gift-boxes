@@ -59,7 +59,7 @@ export default function TarjetasDigitalesSection() {
                       </div>
                       <div>
                         <p className="text-sm font-semibold">
-                          Muestra {item.tipo}: {item.destinatario}
+                          Muestra {item.tipo === "B2C" ? "Personal" : "Institucional"}: {item.destinatario}
                         </p>
                         <p className="text-xs text-[#F5EFE6]/65">
                           {item.remitente}
@@ -83,8 +83,8 @@ export default function TarjetasDigitalesSection() {
                   <Sparkles className="h-4 w-4 text-[#C89B54]" />
                   <span className="text-xs font-semibold uppercase tracking-widest text-[#C89B54]">
                     {muestra.tipo === "B2C"
-                      ? "Tarjeta Emotiva B2C"
-                      : "Salutación Institucional B2B"}
+                      ? "Tarjeta Emotiva Personal"
+                      : "Salutación Institucional"}
                   </span>
                 </div>
                 <span className="rounded-full bg-[#F5EFE6]/10 px-3 py-1 text-[11px] text-[#F5EFE6]/80">

@@ -4,7 +4,7 @@ export interface BoxProduct {
   subtitulo: string;
   precioBs: number;
   empaque: string;
-  segmento: "B2C & B2B" | "Corporativo / Sindicatos" | "Edición Especial";
+  segmento: "Para Regalar" | "Corporativo / Sindicatos" | "Edición Especial";
   badge: string;
   colorFondo: string;
   colorAcento: string;
@@ -34,7 +34,7 @@ export const BOXES_CATALOGO: BoxProduct[] = [
     subtitulo: "Opción Accesible · Calidez Paceña",
     precioBs: 60,
     empaque: "Tote Bag de tocuyo o lona con arte temático reutilizable",
-    segmento: "B2C & B2B",
+    segmento: "Para Regalar",
     badge: "Más pedido",
     colorFondo: "#EFE4D4",
     colorAcento: "#B86B43",
@@ -52,7 +52,7 @@ export const BOXES_CATALOGO: BoxProduct[] = [
     subtitulo: "Opción Media · Elegancia con Visor",
     precioBs: 100,
     empaque: "Caja de cartón kraft troquelada reforzada con visor panorámico",
-    segmento: "B2C & B2B",
+    segmento: "Para Regalar",
     badge: "Ideal Regalo",
     colorFondo: "#E7DFD1",
     colorAcento: "#233827",
@@ -88,7 +88,7 @@ export const BOXES_CATALOGO: BoxProduct[] = [
     subtitulo: "Opción Media · Bienestar Andino",
     precioBs: 100,
     empaque: "Caja kraft con visor panorámico o Tote Bag reforzada",
-    segmento: "B2C & B2B",
+    segmento: "Para Regalar",
     badge: "Natural",
     colorFondo: "#E6ECE4",
     colorAcento: "#233827",
@@ -103,11 +103,11 @@ export const BOXES_CATALOGO: BoxProduct[] = [
   {
     id: "despensa-andina",
     nombre: "Box Despensa Andina",
-    subtitulo: "Lotes B2B · Sindicatos y Colegios",
+    subtitulo: "Lotes Corporativos · Sindicatos y Colegios",
     precioBs: 120,
     empaque: "Jaba de madera o Tote Bag de lona con logo gremial",
     segmento: "Corporativo / Sindicatos",
-    badge: "Cotización B2B",
+    badge: "Cotización Grupal",
     colorFondo: "#ECE2D0",
     colorAcento: "#B86B43",
     productos: [
