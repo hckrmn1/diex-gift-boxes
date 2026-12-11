@@ -123,39 +123,42 @@ export default function AdminModal({
               {dedicatorias.map((d) => (
                 <div
                   key={d.id}
-                  className="rounded-2xl border border-[#233827]/12 bg-[#F5EFE6] p-4"
+                  className="rounded-2xl border border-[#1C4331]/12 bg-[#F8F4E9] p-4"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="text-xs font-bold text-[#233827]">
+                    <span className="text-xs font-bold text-[#1C4331]">
+                      <span className="mr-1.5 rounded bg-[#CD7E31]/20 px-1.5 py-0.5 font-mono text-[10px] text-[#493220]">
+                        {d.codigo}
+                      </span>
                       [{d.tipo}] {d.remitente} → {d.destinatario}
                     </span>
                     <span
                       className={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${
                         d.estado === "QR Generado"
-                          ? "bg-[#233827] text-[#F5EFE6]"
-                          : "bg-[#C89B54]/30 text-[#161D17]"
+                          ? "bg-[#1C4331] text-[#F8F4E9]"
+                          : "bg-[#CD7E31]/25 text-[#493220]"
                       }`}
                     >
                       {d.estado}
                     </span>
                   </div>
-                  <p className="mt-2 text-xs italic text-[#161D17]/85">
+                  <p className="mt-2 text-xs italic text-[#493220]/85">
                     “{d.mensaje}”
                   </p>
-                  <div className="mt-3 flex items-center justify-between text-[11px] text-[#233827]/70">
+                  <div className="mt-3 flex items-center justify-between text-[11px] text-[#493220]/70">
                     <span>
                       {d.box} · {d.fecha}
                     </span>
                     {d.estado !== "QR Generado" ? (
                       <button
                         onClick={() => onMarcarQR(d.id)}
-                        className="inline-flex items-center gap-1 rounded-full bg-[#B86B43] px-3 py-1 font-semibold text-white hover:bg-[#233827]"
+                        className="inline-flex items-center gap-1 rounded-full bg-[#CD7E31] px-3 py-1 font-semibold text-[#F8F4E9] hover:bg-[#1C4331]"
                       >
                         <QrCode className="h-3 w-3" />
                         Marcar QR Generado
                       </button>
                     ) : (
-                      <span className="inline-flex items-center gap-1 font-semibold text-[#233827]">
+                      <span className="inline-flex items-center gap-1 font-semibold text-[#1C4331]">
                         <CheckCircle className="h-3.5 w-3.5" />
                         Listo para imprimir
                       </span>

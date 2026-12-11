@@ -14,7 +14,9 @@ export interface BoxProduct {
 
 export interface DedicatoriaMuestra {
   id: string;
+  codigo: string;
   tipo: "B2C" | "B2B";
+  animacion: "celebracion" | "carino" | "corporativo" | "aniversario";
   remitente: string;
   destinatario: string;
   cargoOInstitucion?: string;
@@ -36,8 +38,8 @@ export const BOXES_CATALOGO: BoxProduct[] = [
     empaque: "Tote Bag de tocuyo o lona con arte temático reutilizable",
     segmento: "Para Regalar",
     badge: "Más pedido",
-    colorFondo: "#EFE4D4",
-    colorAcento: "#B86B43",
+    colorFondo: "#F2ECE0",
+    colorAcento: "#CD7E31",
     productos: [
       "Café molido de altura de Caranavi",
       "Galletas artesanales o surtidas",
@@ -54,8 +56,8 @@ export const BOXES_CATALOGO: BoxProduct[] = [
     empaque: "Caja de cartón kraft troquelada reforzada con visor panorámico",
     segmento: "Para Regalar",
     badge: "Ideal Regalo",
-    colorFondo: "#E7DFD1",
-    colorAcento: "#233827",
+    colorFondo: "#EAE2D3",
+    colorAcento: "#1C4331",
     productos: [
       "Vino de altura (Tarija/Camargo) o sidra tradicional",
       "Quesos maduros seleccionados",
@@ -72,8 +74,8 @@ export const BOXES_CATALOGO: BoxProduct[] = [
     empaque: "Caja de madera tipo jaba artesanal reutilizable con viruta protectora",
     segmento: "Edición Especial",
     badge: "Premium",
-    colorFondo: "#DFD4C3",
-    colorAcento: "#C89B54",
+    colorFondo: "#E6DBC8",
+    colorAcento: "#CD7E31",
     productos: [
       "Vino de reserva o café gourmet de exportación",
       "Chocolates El Ceibo / Ferrero / Garoto",
@@ -90,8 +92,8 @@ export const BOXES_CATALOGO: BoxProduct[] = [
     empaque: "Caja kraft con visor panorámico o Tote Bag reforzada",
     segmento: "Para Regalar",
     badge: "Natural",
-    colorFondo: "#E6ECE4",
-    colorAcento: "#233827",
+    colorFondo: "#E9EFE9",
+    colorAcento: "#1C4331",
     productos: [
       "Infusiones de hierbas andinas",
       "Mermelada artesanal sin azúcar",
@@ -108,8 +110,8 @@ export const BOXES_CATALOGO: BoxProduct[] = [
     empaque: "Jaba de madera o Tote Bag de lona con logo gremial",
     segmento: "Corporativo / Sindicatos",
     badge: "Cotización Grupal",
-    colorFondo: "#ECE2D0",
-    colorAcento: "#B86B43",
+    colorFondo: "#EFE7D8",
+    colorAcento: "#493220",
     productos: [
       "Quinua real embolsada al vacío",
       "Café de altura y galletas tradicionales",
@@ -123,27 +125,59 @@ export const BOXES_CATALOGO: BoxProduct[] = [
 export const MUESTRAS_DEDICATORIAS: DedicatoriaMuestra[] = [
   {
     id: "demo-b2c-1",
+    codigo: "DIEX-2026-001",
     tipo: "B2C",
+    animacion: "carino",
     remitente: "Camila y Mateo (desde Madrid)",
     destinatario: "Papá — Don Carlos Mendoza",
     box: "Box Jaba Artesanal (Bs 150)",
     mensaje:
       "Aunque estemos a miles de kilómetros de La Paz, queríamos que sientas nuestro abrazo en este día. ¡Disfruta tu café de Caranavi y tu vino tarijeño!",
-    mediaUrl: "Audio: Saludo familiar (0:42)",
+    mediaUrl: "Audio: Saludo familiar desde España (0:42)",
     fecha: "2026-12-06",
     estado: "QR Generado",
   },
   {
     id: "demo-b2b-1",
+    codigo: "DIEX-2026-002",
     tipo: "B2B",
+    animacion: "corporativo",
     remitente: "Directorio — Colegio de Abogados de La Paz",
     destinatario: "Afiliados y Personal Administrativo",
     cargoOInstitucion: "Secretaría de Bienestar Social",
     box: "Box Noche de Brindis (Bs 100)",
     mensaje:
       "Reconocemos su compromiso, ética y dedicación durante toda la gestión. Reciban este presente institucional con nuestro más alto aprecio.",
-    mediaUrl: "Video institucional de Presidencia",
+    mediaUrl: "Video institucional de Presidencia (1:15)",
     fecha: "2026-12-06",
+    estado: "QR Generado",
+  },
+  {
+    id: "demo-b2c-2",
+    codigo: "DIEX-2026-003",
+    tipo: "B2C",
+    animacion: "celebracion",
+    remitente: "Tu hermana Valeria y sobrinos",
+    destinatario: "Feliz Cumpleaños, Andrés",
+    box: "Box Tarde de Café (Bs 60)",
+    mensaje:
+      "¡Que este nuevo año de vida esté lleno de éxitos, salud y buenos momentos! Prepara una taza de café de Caranavi y brinda con nosotros.",
+    mediaUrl: "Melodía acústica de cumpleaños + Fotos",
+    fecha: "2026-12-09",
+    estado: "QR Generado",
+  },
+  {
+    id: "demo-b2c-3",
+    codigo: "DIEX-2026-004",
+    tipo: "B2C",
+    animacion: "aniversario",
+    remitente: "Con todo mi amor, Sebastián",
+    destinatario: "Para Sofía · 5to Aniversario",
+    box: "Box Saludable & Vital (Bs 100)",
+    mensaje:
+      "Cinco años compartiendo mañanas, proyectos y sueños en La Paz. Gracias por ser mi mejor compañía cada día. ¡Por muchos más juntos!",
+    mediaUrl: "Nota de voz + Playlist especial (3:20)",
+    fecha: "2026-12-10",
     estado: "QR Generado",
   },
 ];

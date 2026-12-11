@@ -28,7 +28,7 @@ export default function RootLayout({
   return (
     <html lang="es-BO" className="scroll-smooth">
       <body
-        className={`${fraunces.variable} ${jakarta.variable} font-sans bg-[#F5EFE6] text-[#161D17] antialiased selection:bg-[#233827] selection:text-[#F5EFE6]`}
+        className={`${fraunces.variable} ${jakarta.variable} font-sans bg-[#F8F4E9] text-[#493220] antialiased selection:bg-[#1C4331] selection:text-[#F8F4E9]`}
       >
         {children}
       </body>

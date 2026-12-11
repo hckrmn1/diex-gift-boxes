@@ -24,9 +24,12 @@ export default function DedicatoriasSection({
     e.preventDefault();
     if (!remitente.trim() || !destinatario.trim() || !mensaje.trim()) return;
 
+    const randomSuffix = String(Math.floor(100 + Math.random() * 900));
     const nueva: DedicatoriaMuestra = {
       id: `ded-${Date.now()}`,
+      codigo: `DIEX-2026-${randomSuffix}`,
       tipo,
+      animacion: tipo === "B2B" ? "corporativo" : "celebracion",
       remitente: remitente.trim(),
       destinatario: destinatario.trim(),
       box,
@@ -46,25 +49,25 @@ export default function DedicatoriasSection({
   )}`;
 
   return (
-    <section id="dedicatorias" className="bg-[#F5EFE6] py-20 lg:py-24">
+    <section id="dedicatorias" className="bg-[#F8F4E9] py-20 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Formulario para recibir dedicatorias */}
           <div className="lg:col-span-7">
-            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#B86B43]">
+            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#CD7E31]">
               Personalización Digital
             </span>
-            <h2 className="font-display mt-2 text-3xl font-semibold text-[#161D17] sm:text-4xl">
+            <h2 className="font-display mt-2 text-3xl font-semibold text-[#493220] sm:text-4xl">
               Envía tu Dedicatoria para el Código QR
             </h2>
-            <p className="mt-2 text-sm text-[#233827]/80">
+            <p className="mt-2 text-sm text-[#493220]/80">
               Redacta el mensaje que aparecerá cuando escaneen la tarjeta de tu
-              box. Nuestro equipo lo vinculará a tu código QR dinámico.
+              box. Nuestro equipo lo vinculará a tu código único y QR dinámico.
             </p>
 
             <form
               onSubmit={handleSubmit}
-              className="mt-8 space-y-5 rounded-3xl border border-[#233827]/12 bg-[#FBF8F3] p-6 shadow-sm sm:p-8"
+              className="mt-8 space-y-5 rounded-3xl border border-[#1C4331]/12 bg-[#FDFBF5] p-6 shadow-sm sm:p-8"
             >
               <div className="flex gap-3">
                 {(["B2C", "B2B"] as const).map((t) => (
@@ -74,8 +77,8 @@ export default function DedicatoriasSection({
                     onClick={() => setTipo(t)}
                     className={`flex-1 rounded-xl border py-2.5 text-xs font-bold transition ${
                       tipo === t
-                        ? "border-[#233827] bg-[#233827] text-[#F5EFE6]"
-                        : "border-[#233827]/20 text-[#233827]"
+                        ? "border-[#1C4331] bg-[#1C4331] text-[#F8F4E9]"
+                        : "border-[#1C4331]/20 text-[#1C4331]"
                     }`}
                   >
                     {t === "B2C"
@@ -170,7 +173,7 @@ export default function DedicatoriasSection({
               <div className="flex flex-wrap items-center gap-3 pt-2">
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#233827] px-6 py-3 text-xs font-semibold text-[#F5EFE6] transition hover:bg-[#B86B43]"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#1C4331] px-6 py-3 text-xs font-semibold text-[#F8F4E9] transition hover:bg-[#CD7E31]"
                 >
                   <Send className="h-4 w-4" />
                   Registrar Dedicatoria
@@ -179,16 +182,16 @@ export default function DedicatoriasSection({
                   href={waDedicatoria}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full border border-[#233827]/25 px-5 py-3 text-xs font-semibold text-[#233827] transition hover:border-[#233827]"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#1C4331]/25 px-5 py-3 text-xs font-semibold text-[#1C4331] transition hover:border-[#1C4331]"
                 >
-                  <MessageCircle className="h-4 w-4 text-[#B86B43]" />
+                  <MessageCircle className="h-4 w-4 text-[#CD7E31]" />
                   Enviar también por WhatsApp
                 </a>
               </div>
 
               {enviado && (
-                <div className="flex items-center gap-2 rounded-xl bg-[#233827]/10 px-4 py-3 text-xs font-semibold text-[#233827]">
-                  <CheckCircle2 className="h-4 w-4 text-[#233827]" />
+                <div className="flex items-center gap-2 rounded-xl bg-[#1C4331]/10 px-4 py-3 text-xs font-semibold text-[#1C4331]">
+                  <CheckCircle2 className="h-4 w-4 text-[#1C4331]" />
                   ¡Dedicatoria registrada! Ya está disponible en el panel del
                   administrador para generar su QR.
                 </div>
@@ -200,32 +203,32 @@ export default function DedicatoriasSection({
           <div className="lg:col-span-5 flex flex-col justify-center">
             <motion.div
               layout
-              className="rounded-[2rem] border border-[#233827]/15 bg-[#EFE4D4] p-6 shadow-lg sm:p-8"
+              className="rounded-[2rem] border border-[#1C4331]/15 bg-[#EFE6D5] p-6 shadow-lg sm:p-8"
             >
-              <div className="flex items-center justify-between border-b border-[#233827]/10 pb-4">
-                <span className="text-xs font-bold uppercase tracking-widest text-[#B86B43]">
+              <div className="flex items-center justify-between border-b border-[#1C4331]/10 pb-4">
+                <span className="text-xs font-bold uppercase tracking-widest text-[#CD7E31]">
                   Vista previa en vivo
                 </span>
-                <QrCode className="h-5 w-5 text-[#233827]" />
+                <QrCode className="h-5 w-5 text-[#1C4331]" />
               </div>
 
-              <div className="mt-6 rounded-2xl bg-[#FBF8F3] p-6 shadow-inner">
-                <p className="text-[11px] font-bold uppercase tracking-wider text-[#B86B43]">
+              <div className="mt-6 rounded-2xl bg-[#FDFBF5] p-6 shadow-inner">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-[#CD7E31]">
                   {tipo === "B2C" ? "Para" : "Salutación para"}:{" "}
                   {destinatario || "Tu destinatario"}
                 </p>
-                <p className="font-display mt-3 text-lg leading-relaxed text-[#233827]">
+                <p className="font-display mt-3 text-lg leading-relaxed text-[#1C4331]">
                   “
                   {mensaje ||
                     "Aquí aparecerá tu mensaje emotivo o reconocimiento institucional cuando escaneen el código QR del box."}
                   ”
                 </p>
                 {mediaUrl && (
-                  <p className="mt-3 rounded-lg bg-[#EFE4D4] px-3 py-1.5 text-[11px] font-medium text-[#233827]">
+                  <p className="mt-3 rounded-lg bg-[#EFE6D5] px-3 py-1.5 text-[11px] font-medium text-[#1C4331]">
                     Adjunto multimedia: {mediaUrl}
                   </p>
                 )}
-                <div className="mt-5 flex items-center justify-between border-t border-[#233827]/10 pt-3 text-xs text-[#233827]/75">
+                <div className="mt-5 flex items-center justify-between border-t border-[#1C4331]/10 pt-3 text-xs text-[#493220]/75">
                   <span>{box}</span>
                   <span className="font-semibold">
                     — {remitente || "Remitente"}
